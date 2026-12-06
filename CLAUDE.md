@@ -12,3 +12,5 @@ considered.
 @.claude/skills/new-adr/SKILL.md
 @.claude/skills/test-and-lint/SKILL.md
 @.claude/skills/homelab-deploy/SKILL.md
+
+@AGENTS.md
